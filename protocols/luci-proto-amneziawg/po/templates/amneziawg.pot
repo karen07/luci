@@ -1,0 +1,858 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8"
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:28
+msgid "%dh ago"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:26
+msgid "%dm ago"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:24
+msgid "%ds ago"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:319
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:330
+msgid "%s has an invalid tag: <%s>"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:336
+msgid "%s is too long, the packet must not exceed %d bytes"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:289
+msgid "%s must be a number or a range, for example 100-200"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:259
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:274
+msgid "%s must be at least %d when %s is set"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:313
+msgid "%s must consist of <...> tags, for example <r 128> or <b 0x0102>"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:239
+msgid "%s must not be greater than %s"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:250
+msgid "%s must not be less than %s"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:295
+msgid "%s must not overlap with %s"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:944
+msgctxt "Label indicating further amount of allowed ips"
+msgid "+ %d more"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:504
+msgid "Add peer"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:572
+msgid "Address setting is invalid"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1168
+msgid "Addresses"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:933
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1157
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:91
+msgid "Allowed IPs"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:601
+msgid "AllowedIPs setting is invalid"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/root/usr/share/luci/menu.d/luci-proto-amneziawg.json:3
+msgid "AmneziaWG"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:206
+msgid "AmneziaWG Settings"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:161
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:206
+msgid "AmneziaWG Status"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:107
+msgid "AmneziaWG VPN"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:851
+msgid "AmneziaWG peer is disabled"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1260
+msgid "Back to peer configuration"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:144
+msgid "Base64-encoded public key of this interface for sharing."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:796
+msgid "Cancel"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:648
+msgid "Cannot parse configuration: %s"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:998
+msgid "Configuration Export"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1152
+msgid "Connection endpoint"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:455
+msgid "Content padding addition. Number or range, 0-65535 bytes."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:455
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:67
+msgid "ContentPaddingAddition"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:387
+msgid "Cookie reply random prefix size, 0-64 bytes."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1163
+msgid "DNS Servers"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1163
+msgid ""
+"DNS servers for the remote clients using this tunnel to your openwrt device. "
+"Some amneziawg clients require this to be set."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:580
+msgid "DNS setting is invalid"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:111
+msgid "Data Received"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:112
+msgid "Data Transmitted"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:829
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:88
+msgid "Description"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:488
+msgid "Disable cookie messages."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:488
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:74
+msgid "DisableCookies"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:824
+msgid "Disabled"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:853
+msgctxt "Label indicating that AmneziaWG peer is disabled"
+msgid "Disabled"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:80
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:101
+msgid "Dismiss"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1221
+msgid "Download peer configuration file"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:746
+msgid ""
+"Drag or paste a valid <em>*.conf</em> file below to configure the local "
+"AmneziaWG interface."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:506
+msgid "Edit peer"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:824
+msgid "Enable / Disable peer. Restart amneziawg interface to apply changes."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:485
+msgid "Enable random packet trailers."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:90
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:110
+msgid "Endpoint"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:971
+msgid "Endpoint Host"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:987
+msgid "Endpoint Port"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:611
+msgid "Endpoint setting is invalid"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:156
+msgid "Error getting PublicKey"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:353
+msgid "Expecting a value or a range (e.g. 10-20) between 0 and %d"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:444
+msgid "Fifth special junk packet signature."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:192
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:49
+msgid "Firewall Mark"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:423
+msgid "First special junk packet signature."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:439
+msgid "Fourth special junk packet signature."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:206
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:494
+msgid ""
+"Further information about AmneziaWG interfaces and peers at <a href='https://"
+"docs.amnezia.org/documentation/amnezia-wg'>amnezia.org</a>."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1240
+msgid "Generate configuration"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1285
+msgid "Generate configuration…"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:97
+msgid "Generate new key pair"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:930
+msgid "Generate preshared key"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:999
+msgid "Generates a configuration suitable for import on a AmneziaWG peer"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1185
+msgid "Generating QR code…"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/root/usr/share/rpcd/acl.d/luci-amneziawg.json:3
+msgid "Grant access to LuCI AmneziaWG procedures"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:399
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:57
+msgid "H1"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:405
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:58
+msgid "H2"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:411
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:59
+msgid "H3"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:417
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:60
+msgid "H4"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:411
+msgid ""
+"Handshake cookie packet type header. Number or range, 0-4294967295. H1-H4 "
+"ranges must not overlap."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:399
+msgid ""
+"Handshake initiation packet type header. Number or range, 0-4294967295. H1-"
+"H4 ranges must not overlap."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:375
+msgid "Handshake initiation random prefix size, 0-64 bytes."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:405
+msgid ""
+"Handshake response packet type header. Number or range, 0-4294967295. H1-H4 "
+"ranges must not overlap."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:381
+msgid "Handshake response random prefix size, 0-64 bytes."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:449
+msgid "Header protection key shared by both sides. 32-byte Base64 key."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:449
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:66
+msgid "HeaderProtectionKey"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:423
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:61
+msgid "I1"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:429
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:62
+msgid "I2"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:434
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:63
+msgid "I3"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:439
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:64
+msgid "I4"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:444
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:65
+msgid "I5"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:167
+msgid "IP Addresses"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1168
+msgid ""
+"IP addresses for the peer to use inside the tunnel. Some clients require "
+"this setting."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1157
+msgid ""
+"IP addresses that are allowed inside the tunnel. The peer will accept "
+"tunnelled packets with source IP addresses matching this list and route back "
+"packets with matching destination IP."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:201
+msgid "IPv6 routed prefix"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:787
+msgid "Import as peer"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:179
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:787
+msgid "Import configuration"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:815
+msgid "Import configuration as peer…"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:801
+msgid "Import settings"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:637
+msgid "Imported peer configuration"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:179
+msgid "Imports settings from an existing AmneziaWG configuration file"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:166
+msgctxt "AmneziaWG instance heading"
+msgid "Instance \"%h\""
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:44
+msgid "Instance Details"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:40
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:43
+msgid "Invalid Base64 key string"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:196
+msgid "Invalid hexadecimal value"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:358
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:50
+msgid "Jc"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:369
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:52
+msgid "Jmax"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:363
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:51
+msgid "Jmin"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:358
+msgid "Junk packet count, 0-10."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:369
+msgid "Junk packet maximum size, 64-1024 bytes."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:363
+msgid "Junk packet minimum size, 64-1024 bytes."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:95
+msgid "Keep-Alive"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:475
+msgid "Keepalive timeout. Number or range, 0-65535 seconds."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:475
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:71
+msgid "KeepaliveTimeout"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:861
+msgctxt "Label indicating that AmneziaWG peer lacks public key"
+msgid "Key missing"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:94
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:113
+msgid "Latest Handshake"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:162
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:48
+msgid "Listen Port"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:587
+msgid "ListenPort setting is invalid"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:180
+msgid "Load configuration…"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:208
+msgid "Loading data…"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:187
+msgid "MTU"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:480
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:72
+msgid "MaxHandshakeAttempts"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:480
+msgid "Maximum handshake attempts. Number or range, 0-65535 attempts."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:46
+msgid "Name"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:18
+msgctxt "No AmneziaWG peer handshake yet"
+msgid "Never"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:189
+msgid "No AmneziaWG interfaces configured."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:171
+msgid "No Host Routes"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1267
+msgid ""
+"No fixed interface listening port defined, peers might not be able to "
+"initiate connections to this AmneziaWG instance!"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:119
+msgid "No peers connected"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:821
+msgid "No peers defined yet."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:192
+msgid ""
+"Optional. 32-bit mark for packets during firewall processing. Enter value in "
+"hex, starting with <code>0x</code>."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:911
+msgid ""
+"Optional. Base64-encoded preshared key. Adds in an additional layer of "
+"symmetric-key cryptography for post-quantum resistance."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:968
+msgid "Optional. Create routes for Allowed IPs for this peer."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:174
+msgid ""
+"Optional. Create the host routes to peers via this interface. If empty, the "
+"interface with the most specific route to the peer endpoint is used, usually "
+"the WAN. It must have a route for the address family of the peer endpoints."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:829
+msgid "Optional. Description of peer."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:171
+msgid "Optional. Do not create host routes to peers."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:971
+msgid ""
+"Optional. Host of peer. Names are resolved prior to bringing up the "
+"interface."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:933
+msgid ""
+"Optional. IP addresses and prefixes that this peer is allowed to use inside "
+"the tunnel. Usually the peer's tunnel IP addresses and the networks the peer "
+"routes through the tunnel."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:187
+msgid "Optional. Maximum Transmission Unit of tunnel interface."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:987
+msgid "Optional. Port of peer."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:902
+msgid ""
+"Optional. Private key of the AmneziaWG peer. The key is not required for "
+"establishing a connection but allows generating a peer configuration or QR "
+"code if available. It can be removed after the configuration has been "
+"exported."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:992
+msgid ""
+"Optional. Seconds between keep alive messages. Number or range, 0-65535 "
+"seconds. Default is 0 (disabled)."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:162
+msgid "Optional. UDP port used for outgoing and incoming packets."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:656
+msgid "Overwrite the current settings with the imported configuration?"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:883
+msgctxt "Label indicating that AmneziaWG peer uses a PSK"
+msgid "PSK"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:755
+msgid "Paste or drag AmneziaWG peer configuration (awg0.conf) file…"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:748
+msgid ""
+"Paste or drag a AmneziaWG configuration (commonly <em>awg0.conf</em>) from "
+"another system below to create a matching peer entry allowing that system to "
+"connect to the local AmneziaWG interface."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:754
+msgid "Paste or drag supplied AmneziaWG configuration file…"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:109
+msgid "Peer"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:86
+msgid "Peer Details"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:494
+msgid "Peers"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:992
+msgid "Persistent Keep Alive"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:178
+msgctxt "AmneziaWG listen port"
+msgid "Port %d"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:911
+msgid "Preshared Key"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:882
+msgid "Preshared key in use"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:594
+msgid "PresharedKey setting is invalid"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:877
+msgctxt "Label indicating that AmneziaWG peer private key is stored"
+msgid "Private"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:139
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:902
+msgid "Private Key"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:876
+msgid "Private key present"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:584
+msgid "PrivateKey setting is missing or invalid"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:144
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:897
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:47
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:89
+msgid "Public Key"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:859
+msgid "Public key is missing"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:868
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:136
+msgctxt "Tooltip displaying full AmneziaWG peer public key"
+msgid "Public key: %h"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:591
+msgid "PublicKey setting is invalid"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:78
+msgid "QR code generation failed. The configuration may be too large."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:485
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:73
+msgid "RandomTrailers"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:92
+msgid "Received Data"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:167
+msgid "Recommended. IP addresses of the AmneziaWG interface."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:470
+msgid "Reject after time. Number or range, 0-65535 seconds."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:470
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:70
+msgid "RejectAfterTime"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:460
+msgid "Rekey after time. Number or range, 0-65535 seconds."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:465
+msgid "Rekey timeout. Number or range, 0-65535 seconds."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:460
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:68
+msgid "RekeyAfterTime"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:465
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:69
+msgid "RekeyTimeout"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:139
+msgid "Required. Base64-encoded private key for this interface."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:897
+msgid "Required. Public key of the AmneziaWG peer."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:968
+msgid "Route Allowed IPs"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:375
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:53
+msgid "S1"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:381
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:54
+msgid "S2"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:387
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:55
+msgid "S3"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:393
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:56
+msgid "S4"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:429
+msgid "Second special junk packet signature."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1131
+msgid ""
+"The generated configuration can be imported into a AmneziaWG client "
+"application to set up a connection towards this device."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:1152
+msgid ""
+"The public hostname or IP address of this system the peer should connect to. "
+"This usually is a static public IP address, a static hostname or a DDNS "
+"domain."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:434
+msgid "Third special junk packet signature."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:201
+msgid "This is the prefix routed to you by your provider for use by clients"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:749
+msgid ""
+"To configure fully the local AmneziaWG interface from an existing (e.g. "
+"provider supplied) configuration file, use the <strong><a class=\"full-"
+"import\" href=\"#\">configuration import</a></strong> instead."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:93
+msgid "Transmitted Data"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:393
+msgid "Transport packet random prefix size, 0-32 bytes."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:417
+msgid ""
+"Transport packet type header. Number or range, 0-4294967295. H1-H4 ranges "
+"must not overlap."
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:174
+msgid "Underlying interface"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:844
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:132
+msgid "Untitled peer"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:66
+msgid "configured"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:95
+msgctxt "AmneziaWG keep alive interval"
+msgid "every %s seconds"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:49
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:66
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:91
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:95
+msgid "none"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/view/amneziawg/status.js:30
+msgid "over a day ago"
+msgstr ""
+
+#: protocols/luci-proto-amneziawg/htdocs/luci-static/resources/protocol/amneziawg.js:164
+msgid "random"
+msgstr ""

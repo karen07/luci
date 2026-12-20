@@ -1,0 +1,627 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "%dh ago"
+msgstr ""
+
+msgid "%dm ago"
+msgstr ""
+
+msgid "%ds ago"
+msgstr ""
+
+msgid "%s has an invalid tag: <%s>"
+msgstr ""
+
+msgid "%s is too long, the packet must not exceed %d bytes"
+msgstr ""
+
+msgid "%s must be a number or a range, for example 100-200"
+msgstr ""
+
+msgid "%s must be at least %d when %s is set"
+msgstr ""
+
+msgid "%s must consist of <...> tags, for example <r 128> or <b 0x0102>"
+msgstr ""
+
+msgid "%s must not be greater than %s"
+msgstr ""
+
+msgid "%s must not be less than %s"
+msgstr ""
+
+msgid "%s must not overlap with %s"
+msgstr ""
+
+msgctxt "Label indicating further amount of allowed ips"
+msgid "+ %d more"
+msgstr ""
+
+msgid "Add peer"
+msgstr ""
+
+msgid "Address setting is invalid"
+msgstr ""
+
+msgid "Addresses"
+msgstr ""
+
+msgid "Allowed IPs"
+msgstr ""
+
+msgid "AllowedIPs setting is invalid"
+msgstr ""
+
+msgid "AmneziaWG"
+msgstr ""
+
+msgid "AmneziaWG Settings"
+msgstr ""
+
+msgid "AmneziaWG Status"
+msgstr ""
+
+msgid "AmneziaWG VPN"
+msgstr ""
+
+msgid "AmneziaWG peer is disabled"
+msgstr ""
+
+msgid "Back to peer configuration"
+msgstr ""
+
+msgid "Base64-encoded public key of this interface for sharing."
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Cannot parse configuration: %s"
+msgstr ""
+
+msgid "Configuration Export"
+msgstr ""
+
+msgid "Connection endpoint"
+msgstr ""
+
+msgid "Content padding addition. Number or range, 0-65535 bytes."
+msgstr ""
+
+msgid "ContentPaddingAddition"
+msgstr ""
+
+msgid "Cookie reply random prefix size, 0-64 bytes."
+msgstr ""
+
+msgid "DNS Servers"
+msgstr ""
+
+msgid ""
+"DNS servers for the remote clients using this tunnel to your openwrt device. "
+"Some amneziawg clients require this to be set."
+msgstr ""
+
+msgid "DNS setting is invalid"
+msgstr ""
+
+msgid "Data Received"
+msgstr ""
+
+msgid "Data Transmitted"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Disable cookie messages."
+msgstr ""
+
+msgid "DisableCookies"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgctxt "Label indicating that AmneziaWG peer is disabled"
+msgid "Disabled"
+msgstr ""
+
+msgid "Dismiss"
+msgstr ""
+
+msgid "Download peer configuration file"
+msgstr ""
+
+msgid ""
+"Drag or paste a valid <em>*.conf</em> file below to configure the local "
+"AmneziaWG interface."
+msgstr ""
+
+msgid "Edit peer"
+msgstr ""
+
+msgid "Enable / Disable peer. Restart amneziawg interface to apply changes."
+msgstr ""
+
+msgid "Enable random packet trailers."
+msgstr ""
+
+msgid "Endpoint"
+msgstr ""
+
+msgid "Endpoint Host"
+msgstr ""
+
+msgid "Endpoint Port"
+msgstr ""
+
+msgid "Endpoint setting is invalid"
+msgstr ""
+
+msgid "Error getting PublicKey"
+msgstr ""
+
+msgid "Expecting a value or a range (e.g. 10-20) between 0 and %d"
+msgstr ""
+
+msgid "Fifth special junk packet signature."
+msgstr ""
+
+msgid "Firewall Mark"
+msgstr ""
+
+msgid "First special junk packet signature."
+msgstr ""
+
+msgid "Fourth special junk packet signature."
+msgstr ""
+
+msgid ""
+"Further information about AmneziaWG interfaces and peers at <a href='https://"
+"docs.amnezia.org/documentation/amnezia-wg'>amnezia.org</a>."
+msgstr ""
+
+msgid "Generate configuration"
+msgstr ""
+
+msgid "Generate configuration…"
+msgstr ""
+
+msgid "Generate new key pair"
+msgstr ""
+
+msgid "Generate preshared key"
+msgstr ""
+
+msgid "Generates a configuration suitable for import on a AmneziaWG peer"
+msgstr ""
+
+msgid "Generating QR code…"
+msgstr ""
+
+msgid "Grant access to LuCI AmneziaWG procedures"
+msgstr ""
+
+msgid "H1"
+msgstr ""
+
+msgid "H2"
+msgstr ""
+
+msgid "H3"
+msgstr ""
+
+msgid "H4"
+msgstr ""
+
+msgid ""
+"Handshake cookie packet type header. Number or range, 0-4294967295. H1-H4 "
+"ranges must not overlap."
+msgstr ""
+
+msgid ""
+"Handshake initiation packet type header. Number or range, 0-4294967295. H1-"
+"H4 ranges must not overlap."
+msgstr ""
+
+msgid "Handshake initiation random prefix size, 0-64 bytes."
+msgstr ""
+
+msgid ""
+"Handshake response packet type header. Number or range, 0-4294967295. H1-H4 "
+"ranges must not overlap."
+msgstr ""
+
+msgid "Handshake response random prefix size, 0-64 bytes."
+msgstr ""
+
+msgid "Header protection key shared by both sides. 32-byte Base64 key."
+msgstr ""
+
+msgid "HeaderProtectionKey"
+msgstr ""
+
+msgid "I1"
+msgstr ""
+
+msgid "I2"
+msgstr ""
+
+msgid "I3"
+msgstr ""
+
+msgid "I4"
+msgstr ""
+
+msgid "I5"
+msgstr ""
+
+msgid "IP Addresses"
+msgstr ""
+
+msgid ""
+"IP addresses for the peer to use inside the tunnel. Some clients require "
+"this setting."
+msgstr ""
+
+msgid ""
+"IP addresses that are allowed inside the tunnel. The peer will accept "
+"tunnelled packets with source IP addresses matching this list and route back "
+"packets with matching destination IP."
+msgstr ""
+
+msgid "IPv6 routed prefix"
+msgstr ""
+
+msgid "Import as peer"
+msgstr ""
+
+msgid "Import configuration"
+msgstr ""
+
+msgid "Import configuration as peer…"
+msgstr ""
+
+msgid "Import settings"
+msgstr ""
+
+msgid "Imported peer configuration"
+msgstr ""
+
+msgid "Imports settings from an existing AmneziaWG configuration file"
+msgstr ""
+
+msgctxt "AmneziaWG instance heading"
+msgid "Instance \"%h\""
+msgstr ""
+
+msgid "Instance Details"
+msgstr ""
+
+msgid "Invalid Base64 key string"
+msgstr ""
+
+msgid "Invalid hexadecimal value"
+msgstr ""
+
+msgid "Jc"
+msgstr ""
+
+msgid "Jmax"
+msgstr ""
+
+msgid "Jmin"
+msgstr ""
+
+msgid "Junk packet count, 0-10."
+msgstr ""
+
+msgid "Junk packet maximum size, 64-1024 bytes."
+msgstr ""
+
+msgid "Junk packet minimum size, 64-1024 bytes."
+msgstr ""
+
+msgid "Keep-Alive"
+msgstr ""
+
+msgid "Keepalive timeout. Number or range, 0-65535 seconds."
+msgstr ""
+
+msgid "KeepaliveTimeout"
+msgstr ""
+
+msgctxt "Label indicating that AmneziaWG peer lacks public key"
+msgid "Key missing"
+msgstr ""
+
+msgid "Latest Handshake"
+msgstr ""
+
+msgid "Listen Port"
+msgstr ""
+
+msgid "ListenPort setting is invalid"
+msgstr ""
+
+msgid "Load configuration…"
+msgstr ""
+
+msgid "Loading data…"
+msgstr ""
+
+msgid "MTU"
+msgstr ""
+
+msgid "MaxHandshakeAttempts"
+msgstr ""
+
+msgid "Maximum handshake attempts. Number or range, 0-65535 attempts."
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgctxt "No AmneziaWG peer handshake yet"
+msgid "Never"
+msgstr ""
+
+msgid "No AmneziaWG interfaces configured."
+msgstr ""
+
+msgid "No Host Routes"
+msgstr ""
+
+msgid ""
+"No fixed interface listening port defined, peers might not be able to "
+"initiate connections to this AmneziaWG instance!"
+msgstr ""
+
+msgid "No peers connected"
+msgstr ""
+
+msgid "No peers defined yet."
+msgstr ""
+
+msgid ""
+"Optional. 32-bit mark for packets during firewall processing. Enter value in "
+"hex, starting with <code>0x</code>."
+msgstr ""
+
+msgid ""
+"Optional. Base64-encoded preshared key. Adds in an additional layer of "
+"symmetric-key cryptography for post-quantum resistance."
+msgstr ""
+
+msgid "Optional. Create routes for Allowed IPs for this peer."
+msgstr ""
+
+msgid ""
+"Optional. Create the host routes to peers via this interface. If empty, the "
+"interface with the most specific route to the peer endpoint is used, usually "
+"the WAN. It must have a route for the address family of the peer endpoints."
+msgstr ""
+
+msgid "Optional. Description of peer."
+msgstr ""
+
+msgid "Optional. Do not create host routes to peers."
+msgstr ""
+
+msgid ""
+"Optional. Host of peer. Names are resolved prior to bringing up the "
+"interface."
+msgstr ""
+
+msgid ""
+"Optional. IP addresses and prefixes that this peer is allowed to use inside "
+"the tunnel. Usually the peer's tunnel IP addresses and the networks the peer "
+"routes through the tunnel."
+msgstr ""
+
+msgid "Optional. Maximum Transmission Unit of tunnel interface."
+msgstr ""
+
+msgid "Optional. Port of peer."
+msgstr ""
+
+msgid ""
+"Optional. Private key of the AmneziaWG peer. The key is not required for "
+"establishing a connection but allows generating a peer configuration or QR "
+"code if available. It can be removed after the configuration has been "
+"exported."
+msgstr ""
+
+msgid ""
+"Optional. Seconds between keep alive messages. Number or range, 0-65535 "
+"seconds. Default is 0 (disabled)."
+msgstr ""
+
+msgid "Optional. UDP port used for outgoing and incoming packets."
+msgstr ""
+
+msgid "Overwrite the current settings with the imported configuration?"
+msgstr ""
+
+msgctxt "Label indicating that AmneziaWG peer uses a PSK"
+msgid "PSK"
+msgstr ""
+
+msgid "Paste or drag AmneziaWG peer configuration (awg0.conf) file…"
+msgstr ""
+
+msgid ""
+"Paste or drag a AmneziaWG configuration (commonly <em>awg0.conf</em>) from "
+"another system below to create a matching peer entry allowing that system to "
+"connect to the local AmneziaWG interface."
+msgstr ""
+
+msgid "Paste or drag supplied AmneziaWG configuration file…"
+msgstr ""
+
+msgid "Peer"
+msgstr ""
+
+msgid "Peer Details"
+msgstr ""
+
+msgid "Peers"
+msgstr ""
+
+msgid "Persistent Keep Alive"
+msgstr ""
+
+msgctxt "AmneziaWG listen port"
+msgid "Port %d"
+msgstr ""
+
+msgid "Preshared Key"
+msgstr ""
+
+msgid "Preshared key in use"
+msgstr ""
+
+msgid "PresharedKey setting is invalid"
+msgstr ""
+
+msgctxt "Label indicating that AmneziaWG peer private key is stored"
+msgid "Private"
+msgstr ""
+
+msgid "Private Key"
+msgstr ""
+
+msgid "Private key present"
+msgstr ""
+
+msgid "PrivateKey setting is missing or invalid"
+msgstr ""
+
+msgid "Public Key"
+msgstr ""
+
+msgid "Public key is missing"
+msgstr ""
+
+msgctxt "Tooltip displaying full AmneziaWG peer public key"
+msgid "Public key: %h"
+msgstr ""
+
+msgid "PublicKey setting is invalid"
+msgstr ""
+
+msgid "QR code generation failed. The configuration may be too large."
+msgstr ""
+
+msgid "RandomTrailers"
+msgstr ""
+
+msgid "Received Data"
+msgstr ""
+
+msgid "Recommended. IP addresses of the AmneziaWG interface."
+msgstr ""
+
+msgid "Reject after time. Number or range, 0-65535 seconds."
+msgstr ""
+
+msgid "RejectAfterTime"
+msgstr ""
+
+msgid "Rekey after time. Number or range, 0-65535 seconds."
+msgstr ""
+
+msgid "Rekey timeout. Number or range, 0-65535 seconds."
+msgstr ""
+
+msgid "RekeyAfterTime"
+msgstr ""
+
+msgid "RekeyTimeout"
+msgstr ""
+
+msgid "Required. Base64-encoded private key for this interface."
+msgstr ""
+
+msgid "Required. Public key of the AmneziaWG peer."
+msgstr ""
+
+msgid "Route Allowed IPs"
+msgstr ""
+
+msgid "S1"
+msgstr ""
+
+msgid "S2"
+msgstr ""
+
+msgid "S3"
+msgstr ""
+
+msgid "S4"
+msgstr ""
+
+msgid "Second special junk packet signature."
+msgstr ""
+
+msgid ""
+"The generated configuration can be imported into a AmneziaWG client "
+"application to set up a connection towards this device."
+msgstr ""
+
+msgid ""
+"The public hostname or IP address of this system the peer should connect to. "
+"This usually is a static public IP address, a static hostname or a DDNS "
+"domain."
+msgstr ""
+
+msgid "Third special junk packet signature."
+msgstr ""
+
+msgid "This is the prefix routed to you by your provider for use by clients"
+msgstr ""
+
+msgid ""
+"To configure fully the local AmneziaWG interface from an existing (e.g. "
+"provider supplied) configuration file, use the <strong><a class=\"full-"
+"import\" href=\"#\">configuration import</a></strong> instead."
+msgstr ""
+
+msgid "Transmitted Data"
+msgstr ""
+
+msgid "Transport packet random prefix size, 0-32 bytes."
+msgstr ""
+
+msgid ""
+"Transport packet type header. Number or range, 0-4294967295. H1-H4 ranges "
+"must not overlap."
+msgstr ""
+
+msgid "Underlying interface"
+msgstr ""
+
+msgid "Untitled peer"
+msgstr ""
+
+msgid "configured"
+msgstr ""
+
+msgctxt "AmneziaWG keep alive interval"
+msgid "every %s seconds"
+msgstr ""
+
+msgid "none"
+msgstr ""
+
+msgid "over a day ago"
+msgstr ""
+
+msgid "random"
+msgstr ""
